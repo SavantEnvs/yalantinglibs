@@ -1,0 +1,11 @@
+project: savantenvs/yalantinglibs
+target: fuzz_struct_xml
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_struct_xml/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_struct_xml
+    libfuzzer: true
+    timeout: 5

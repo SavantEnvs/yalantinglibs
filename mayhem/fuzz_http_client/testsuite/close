@@ -1,0 +1,5 @@
+HTTP/1.1 404 Not Found
+Set-Cookie: a=b; Path=/
+Connection: close
+
+not found

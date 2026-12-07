@@ -1,0 +1,6 @@
+GET /a/b?x=1&y=%20z HTTP/1.1
+Host: example.com
+Cookie: a=b; c=d
+Range: bytes=0-10,20-
+Connection: keep-alive
+

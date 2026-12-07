@@ -1,0 +1,24 @@
+version: 3
+enabled: true
+big: 42
+ratio: 0.5
+score: -1.25
+c: x
+title: "he\"llo"
+tags:
+  - a
+  - 'b c'
+items:
+  - id: 7
+    name: n
+    values: [1, 2, 3]
+    pos: {x: 1, y: 2.5}
+counts:
+  k: 1
+  j: -2
+origin:
+  x: 0
+  y: 0
+note: |
+  multi
+  line

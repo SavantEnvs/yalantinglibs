@@ -1,0 +1,11 @@
+project: savantenvs/yalantinglibs
+target: fuzz_json_value
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_json_value/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_json_value
+    libfuzzer: true
+    timeout: 5

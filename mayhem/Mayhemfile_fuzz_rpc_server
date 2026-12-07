@@ -1,0 +1,11 @@
+project: savantenvs/yalantinglibs
+target: fuzz_rpc_server
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_rpc_server/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_rpc_server
+    libfuzzer: true
+    timeout: 5
