@@ -1,0 +1,11 @@
+project: savantenvs/yalantinglibs
+target: fuzz_http_client
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_http_client/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_http_client
+    libfuzzer: true
+    timeout: 5

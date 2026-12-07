@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- comment -->
+<xml_doc_t lang="en" id="1">
+  <title>hello &amp; bye</title>
+  <version>3</version>
+  <item><id>7</id><name>n</name><values>1</values><values>2</values><pos><x>1</x><y>2.5</y></pos></item>
+  <note>a note</note>
+  <body><![CDATA[raw <data>]]></body>
+</xml_doc_t>

@@ -1,0 +1,3 @@
+GET /user/42/item/abc HTTP/1.1
+Host: a
+
